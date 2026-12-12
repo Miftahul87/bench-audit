@@ -1,0 +1,3 @@
+{"id": "shop/discount", "entry_point": "price", "reference": "def price(total):\n    if total >= 100:\n        return total - 10\n    return total\n", "tests": "assert price(50) == 50\nassert price(200) == 190\nassert price(99) == 99\nassert price(130) == 120\n"}
+{"id": "shop/discount-fixed", "entry_point": "price", "reference": "def price(total):\n    if total >= 100:\n        return total - 10\n    return total\n", "tests": "assert price(50) == 50\nassert price(200) == 190\nassert price(99) == 99\nassert price(100) == 90\n"}
+{"id": "shop/no-assert", "entry_point": "total", "reference": "def total(prices):\n    return sum(prices)\n", "tests": "result = total([1, 2, 3])\n"}

@@ -1,0 +1,17 @@
+{
+  "tasks_covered_by_plus": 164,
+  "tasks_flagged": 31,
+  "tasks_confirmed_by_stronger_tests": 28,
+  "tasks_with_legal_witness_or_confirmed": 30,
+  "findings": 88,
+  "findings_with_legal_witness": 74,
+  "findings_by_stronger_tests": {
+    "ok": 21,
+    "wrong": 67
+  },
+  "tasks_not_confirmed": [
+    "HumanEval/116",
+    "HumanEval/6",
+    "HumanEval/94"
+  ]
+}

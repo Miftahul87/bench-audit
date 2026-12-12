@@ -1,0 +1,27 @@
+{
+  "tasks_covered_by_plus": 378,
+  "tasks_flagged": 62,
+  "tasks_confirmed_by_stronger_tests": 49,
+  "tasks_with_legal_witness_or_confirmed": 51,
+  "findings": 221,
+  "findings_with_legal_witness": 127,
+  "findings_by_stronger_tests": {
+    "ok": 94,
+    "wrong": 127
+  },
+  "tasks_not_confirmed": [
+    "MBPP/125",
+    "MBPP/145",
+    "MBPP/576",
+    "MBPP/597",
+    "MBPP/620",
+    "MBPP/721",
+    "MBPP/751",
+    "MBPP/755",
+    "MBPP/793",
+    "MBPP/804",
+    "MBPP/807",
+    "MBPP/9",
+    "MBPP/92"
+  ]
+}

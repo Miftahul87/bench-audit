@@ -1,0 +1,2493 @@
+{
+ "summary": {
+  "tasks": 164,
+  "verdicts": {
+   "broken_reference": 0,
+   "flaky_tests": 0,
+   "too_slow": 0,
+   "stub_passes": 0,
+   "examples_pass": 1,
+   "weak_tests": 31,
+   "no_defect_found": 132
+  },
+  "mutants": 2086,
+  "survived": 250,
+  "unfinished": 0,
+  "with_counterexample": 88
+ },
+ "tasks": [
+  {
+   "id": "HumanEval/0",
+   "verdict": "no_defect_found",
+   "mutants": 7,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/1",
+   "verdict": "no_defect_found",
+   "mutants": 13,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/2",
+   "verdict": "no_defect_found",
+   "mutants": 1,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/3",
+   "verdict": "no_defect_found",
+   "mutants": 10,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/4",
+   "verdict": "no_defect_found",
+   "mutants": 3,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/5",
+   "verdict": "no_defect_found",
+   "mutants": 5,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/6",
+   "verdict": "weak_tests",
+   "mutants": 11,
+   "survived": 2,
+   "with_counterexample": 2,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 14,
+     "before": "max_depth = 0",
+     "after": "max_depth = 1",
+     "call": "parse_nested_parens('(()())((())) ()(((()) )())')",
+     "expected": "[3, 4, 0]",
+     "actual": "[3, 4, 1]"
+    },
+    {
+     "kind": "mutant",
+     "line": 14,
+     "before": "max_depth = 0",
+     "after": "max_depth = -1",
+     "call": "parse_nested_parens('() (()()((())) ((( ))))')",
+     "expected": "[1, 4, 3, 0]",
+     "actual": "[1, 4, 3, -1]"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/7",
+   "verdict": "no_defect_found",
+   "mutants": 1,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/8",
+   "verdict": "no_defect_found",
+   "mutants": 6,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/9",
+   "verdict": "no_defect_found",
+   "mutants": 0,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/10",
+   "verdict": "weak_tests",
+   "mutants": 10,
+   "survived": 2,
+   "with_counterexample": 2,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 26,
+     "before": "beginning_of_suffix += 1",
+     "after": "beginning_of_suffix -= 1",
+     "call": "make_palindrome('jerr')",
+     "expected": "'jerrej'",
+     "actual": "'jerrrej'"
+    },
+    {
+     "kind": "mutant",
+     "line": 26,
+     "before": "beginning_of_suffix += 1",
+     "after": "beginning_of_suffix += 2",
+     "call": "make_palindrome('zx')",
+     "expected": "'zxz'",
+     "actual": "'zxxz'"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/11",
+   "verdict": "no_defect_found",
+   "mutants": 1,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/12",
+   "verdict": "no_defect_found",
+   "mutants": 2,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/13",
+   "verdict": "no_defect_found",
+   "mutants": 2,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/14",
+   "verdict": "no_defect_found",
+   "mutants": 3,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/15",
+   "verdict": "no_defect_found",
+   "mutants": 3,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/16",
+   "verdict": "no_defect_found",
+   "mutants": 0,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/17",
+   "verdict": "no_defect_found",
+   "mutants": 6,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/18",
+   "verdict": "no_defect_found",
+   "mutants": 11,
+   "survived": 2,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/19",
+   "verdict": "no_defect_found",
+   "mutants": 20,
+   "survived": 6,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/20",
+   "verdict": "weak_tests",
+   "mutants": 6,
+   "survived": 2,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 23,
+     "before": "if new_distance < distance:",
+     "after": "if new_distance <= distance:",
+     "call": "find_closest_elements([1.0, 3.0, 4.0, 5.0, 2.0])",
+     "expected": "(1.0, 2.0)",
+     "actual": "(2.0, 3.0)"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/21",
+   "verdict": "no_defect_found",
+   "mutants": 3,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/22",
+   "verdict": "no_defect_found",
+   "mutants": 0,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/23",
+   "verdict": "no_defect_found",
+   "mutants": 0,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/24",
+   "verdict": "no_defect_found",
+   "mutants": 4,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/25",
+   "verdict": "no_defect_found",
+   "mutants": 21,
+   "survived": 4,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/26",
+   "verdict": "no_defect_found",
+   "mutants": 5,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/27",
+   "verdict": "no_defect_found",
+   "mutants": 0,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/28",
+   "verdict": "no_defect_found",
+   "mutants": 0,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/29",
+   "verdict": "no_defect_found",
+   "mutants": 0,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/30",
+   "verdict": "no_defect_found",
+   "mutants": 5,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/31",
+   "verdict": "weak_tests",
+   "mutants": 17,
+   "survived": 3,
+   "with_counterexample": 2,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 20,
+     "before": "if n < 2:",
+     "after": "if n <= 2:",
+     "call": "is_prime(2)",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 20,
+     "before": "if n < 2:",
+     "after": "if n < 3:",
+     "call": "is_prime(2)",
+     "expected": "True",
+     "actual": "False"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/32",
+   "verdict": "weak_tests",
+   "mutants": 20,
+   "survived": 5,
+   "with_counterexample": 4,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 25,
+     "before": "while poly(xs, begin) * poly(xs, end) > 0:",
+     "after": "while poly(xs, begin) * poly(xs, end) >= 0:",
+     "call": "find_zero([-4, -4, 7, 4])",
+     "expected": "-2.0",
+     "actual": "0.8430703307967633"
+    },
+    {
+     "kind": "mutant",
+     "line": 27,
+     "before": "end *= 2.0",
+     "after": "end += 2.0",
+     "call": "find_zero([-3, 6, 9, -10])",
+     "expected": "-0.6685768984025344",
+     "actual": "1.1922027709515532"
+    },
+    {
+     "kind": "mutant",
+     "line": 25,
+     "before": "while poly(xs, begin) * poly(xs, end) > 0:",
+     "after": "while poly(xs, begin) * poly(xs, end) > 1:",
+     "call": "find_zero([-1, 0])",
+     "expected": "-inf",
+     "actual": "0.9999999999417923"
+    },
+    {
+     "kind": "mutant",
+     "line": 25,
+     "before": "while poly(xs, begin) * poly(xs, end) > 0:",
+     "after": "while poly(xs, begin) * poly(xs, end) > -1:",
+     "call": "find_zero([-4, -4, 7, 4])",
+     "expected": "-2.0",
+     "actual": "0.8430703307967633"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/33",
+   "verdict": "no_defect_found",
+   "mutants": 4,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/34",
+   "verdict": "examples_pass",
+   "mutants": 0,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "examples",
+     "line": 0,
+     "before": "",
+     "after": "",
+     "call": "unique([5, 3, 5, 3, 9, 2, 3, 0, 123])",
+     "expected": "[0, 2, 3, 5, 9, 123]",
+     "actual": "None"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/35",
+   "verdict": "no_defect_found",
+   "mutants": 5,
+   "survived": 3,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/36",
+   "verdict": "no_defect_found",
+   "mutants": 18,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/37",
+   "verdict": "no_defect_found",
+   "mutants": 11,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/38",
+   "verdict": "no_defect_found",
+   "mutants": 0,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/39",
+   "verdict": "no_defect_found",
+   "mutants": 41,
+   "survived": 6,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/40",
+   "verdict": "weak_tests",
+   "mutants": 13,
+   "survived": 5,
+   "with_counterexample": 5,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 21,
+     "before": "for j in range(i + 1, len(l)):",
+     "after": "for j in range(i - 1, len(l)):",
+     "call": "triples_sum_to_zero([-71, 3, 3, -2, 1])",
+     "expected": "False",
+     "actual": "True"
+    },
+    {
+     "kind": "mutant",
+     "line": 21,
+     "before": "for j in range(i + 1, len(l)):",
+     "after": "for j in range(i + 2, len(l)):",
+     "call": "triples_sum_to_zero([3, 1, -2, 1])",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 21,
+     "before": "for j in range(i + 1, len(l)):",
+     "after": "for j in range(i + 0, len(l)):",
+     "call": "triples_sum_to_zero([-85, 3, 1, -2])",
+     "expected": "False",
+     "actual": "True"
+    },
+    {
+     "kind": "mutant",
+     "line": 22,
+     "before": "for k in range(j + 1, len(l)):",
+     "after": "for k in range(j - 1, len(l)):",
+     "call": "triples_sum_to_zero([-71, 3, 3, -2, 1])",
+     "expected": "False",
+     "actual": "True"
+    },
+    {
+     "kind": "mutant",
+     "line": 22,
+     "before": "for k in range(j + 1, len(l)):",
+     "after": "for k in range(j + 0, len(l)):",
+     "call": "triples_sum_to_zero([-71, 3, 3, -2, 1])",
+     "expected": "False",
+     "actual": "True"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/41",
+   "verdict": "no_defect_found",
+   "mutants": 2,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/42",
+   "verdict": "no_defect_found",
+   "mutants": 3,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/43",
+   "verdict": "weak_tests",
+   "mutants": 9,
+   "survived": 1,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 20,
+     "before": "for j in range(i + 1, len(l)):",
+     "after": "for j in range(i + 2, len(l)):",
+     "call": "pairs_sum_to_zero([-3, 9, -1, 1, 2, 30])",
+     "expected": "True",
+     "actual": "False"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/44",
+   "verdict": "no_defect_found",
+   "mutants": 8,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/45",
+   "verdict": "no_defect_found",
+   "mutants": 2,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/46",
+   "verdict": "no_defect_found",
+   "mutants": 33,
+   "survived": 3,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/47",
+   "verdict": "no_defect_found",
+   "mutants": 20,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/48",
+   "verdict": "no_defect_found",
+   "mutants": 7,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/49",
+   "verdict": "no_defect_found",
+   "mutants": 6,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/50",
+   "verdict": "no_defect_found",
+   "mutants": 8,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/51",
+   "verdict": "no_defect_found",
+   "mutants": 1,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/52",
+   "verdict": "no_defect_found",
+   "mutants": 5,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/53",
+   "verdict": "no_defect_found",
+   "mutants": 1,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/54",
+   "verdict": "no_defect_found",
+   "mutants": 1,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/55",
+   "verdict": "no_defect_found",
+   "mutants": 17,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/56",
+   "verdict": "no_defect_found",
+   "mutants": 18,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/57",
+   "verdict": "no_defect_found",
+   "mutants": 7,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/58",
+   "verdict": "no_defect_found",
+   "mutants": 1,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/59",
+   "verdict": "weak_tests",
+   "mutants": 30,
+   "survived": 14,
+   "with_counterexample": 7,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 11,
+     "before": "if k < 2:",
+     "after": "if k <= 2:",
+     "call": "largest_prime_factor(64)",
+     "expected": "2",
+     "actual": "1"
+    },
+    {
+     "kind": "mutant",
+     "line": 18,
+     "before": "for j in range(2, n + 1):",
+     "after": "for j in range(3, n + 1):",
+     "call": "largest_prime_factor(64)",
+     "expected": "2",
+     "actual": "1"
+    },
+    {
+     "kind": "mutant",
+     "line": 18,
+     "before": "for j in range(2, n + 1):",
+     "after": "for j in range(2, n - 1):",
+     "call": "largest_prime_factor(331)",
+     "expected": "331",
+     "actual": "1"
+    },
+    {
+     "kind": "mutant",
+     "line": 11,
+     "before": "if k < 2:",
+     "after": "if k < 3:",
+     "call": "largest_prime_factor(64)",
+     "expected": "2",
+     "actual": "1"
+    },
+    {
+     "kind": "mutant",
+     "line": 13,
+     "before": "for i in range(2, k - 1):",
+     "after": "for i in range(3, k - 1):",
+     "call": "largest_prime_factor(64)",
+     "expected": "2",
+     "actual": "4"
+    },
+    {
+     "kind": "mutant",
+     "line": 18,
+     "before": "for j in range(2, n + 1):",
+     "after": "for j in range(2, n + 0):",
+     "call": "largest_prime_factor(331)",
+     "expected": "331",
+     "actual": "1"
+    },
+    {
+     "kind": "mutant",
+     "line": 13,
+     "before": "for i in range(2, k - 1):",
+     "after": "for i in range(2, k - 2):",
+     "call": "largest_prime_factor(64)",
+     "expected": "2",
+     "actual": "4"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/60",
+   "verdict": "no_defect_found",
+   "mutants": 3,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/61",
+   "verdict": "no_defect_found",
+   "mutants": 18,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/62",
+   "verdict": "no_defect_found",
+   "mutants": 3,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/63",
+   "verdict": "no_defect_found",
+   "mutants": 26,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/64",
+   "verdict": "no_defect_found",
+   "mutants": 12,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/65",
+   "verdict": "no_defect_found",
+   "mutants": 8,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/66",
+   "verdict": "no_defect_found",
+   "mutants": 6,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/67",
+   "verdict": "no_defect_found",
+   "mutants": 2,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/68",
+   "verdict": "weak_tests",
+   "mutants": 10,
+   "survived": 2,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 36,
+     "before": "if len(arr) == 0:",
+     "after": "if len(arr) == 1:",
+     "call": "pluck([2])",
+     "expected": "[2, 0]",
+     "actual": "[]"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/69",
+   "verdict": "no_defect_found",
+   "mutants": 16,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/70",
+   "verdict": "no_defect_found",
+   "mutants": 5,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/71",
+   "verdict": "weak_tests",
+   "mutants": 29,
+   "survived": 2,
+   "with_counterexample": 2,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 13,
+     "before": "if a + b <= c or a + c <= b or b + c <= a:",
+     "after": "if a + b <= c or a + c < b or b + c <= a:",
+     "call": "triangle_area(2, 4, 2)",
+     "expected": "-1",
+     "actual": "0.0"
+    },
+    {
+     "kind": "mutant",
+     "line": 13,
+     "before": "if a + b <= c or a + c <= b or b + c <= a:",
+     "after": "if a + b <= c or a + c <= b or b + c < a:",
+     "call": "triangle_area(4, 1, 3)",
+     "expected": "-1",
+     "actual": "0.0"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/72",
+   "verdict": "no_defect_found",
+   "mutants": 21,
+   "survived": 3,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/73",
+   "verdict": "no_defect_found",
+   "mutants": 13,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/74",
+   "verdict": "no_defect_found",
+   "mutants": 9,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/75",
+   "verdict": "weak_tests",
+   "mutants": 28,
+   "survived": 7,
+   "with_counterexample": 4,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 16,
+     "before": "for i in range(2, 101):",
+     "after": "for i in range(2, 102):",
+     "call": "is_multiply_prime(404)",
+     "expected": "False",
+     "actual": "True"
+    },
+    {
+     "kind": "mutant",
+     "line": 11,
+     "before": "for j in range(2, n):",
+     "after": "for j in range(3, n):",
+     "call": "is_multiply_prime(32)",
+     "expected": "False",
+     "actual": "True"
+    },
+    {
+     "kind": "mutant",
+     "line": 18,
+     "before": "for j in range(2, 101):",
+     "after": "for j in range(2, 102):",
+     "call": "is_multiply_prime(404)",
+     "expected": "False",
+     "actual": "True"
+    },
+    {
+     "kind": "mutant",
+     "line": 20,
+     "before": "for k in range(2, 101):",
+     "after": "for k in range(2, 102):",
+     "call": "is_multiply_prime(404)",
+     "expected": "False",
+     "actual": "True"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/76",
+   "verdict": "weak_tests",
+   "mutants": 13,
+   "survived": 1,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 14,
+     "before": "if n == 1:",
+     "after": "if n == 0:",
+     "call": "is_simple_power(300, 1)",
+     "expected": "False",
+     "actual": "never returns"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/77",
+   "verdict": "no_defect_found",
+   "mutants": 6,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/78",
+   "verdict": "no_defect_found",
+   "mutants": 8,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/79",
+   "verdict": "no_defect_found",
+   "mutants": 4,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/80",
+   "verdict": "weak_tests",
+   "mutants": 28,
+   "survived": 1,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 19,
+     "before": "if s[i] == s[i + 1] or s[i + 1] == s[i + 2] or s[i] == s[i + 2]:",
+     "after": "if s[i] == s[i + 2] or s[i + 1] == s[i + 2] or s[i] == s[i + 2]:",
+     "call": "is_happy('aadb')",
+     "expected": "False",
+     "actual": "True"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/81",
+   "verdict": "weak_tests",
+   "mutants": 34,
+   "survived": 4,
+   "with_counterexample": 3,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 39,
+     "before": "elif gpa > 2.7:",
+     "after": "elif gpa >= 2.7:",
+     "call": "numerical_letter_grade([2.7])",
+     "expected": "['B-']",
+     "actual": "['B']"
+    },
+    {
+     "kind": "mutant",
+     "line": 41,
+     "before": "elif gpa > 2.3:",
+     "after": "elif gpa >= 2.3:",
+     "call": "numerical_letter_grade([1, 1.5, 0.3, 2.8, 2.3])",
+     "expected": "['D', 'C-', 'D-', 'B', 'C+']",
+     "actual": "['D', 'C-', 'D-', 'B', 'B-']"
+    },
+    {
+     "kind": "mutant",
+     "line": 47,
+     "before": "elif gpa > 1.3:",
+     "after": "elif gpa >= 1.3:",
+     "call": "numerical_letter_grade([1, 1.3, 1.5, 2.8, 3.3])",
+     "expected": "['D', 'D+', 'C-', 'B', 'B+']",
+     "actual": "['D', 'C-', 'C-', 'B', 'B+']"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/82",
+   "verdict": "no_defect_found",
+   "mutants": 17,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/83",
+   "verdict": "no_defect_found",
+   "mutants": 13,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/84",
+   "verdict": "no_defect_found",
+   "mutants": 2,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/85",
+   "verdict": "no_defect_found",
+   "mutants": 10,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/86",
+   "verdict": "no_defect_found",
+   "mutants": 0,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/87",
+   "verdict": "no_defect_found",
+   "mutants": 6,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/88",
+   "verdict": "no_defect_found",
+   "mutants": 14,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/89",
+   "verdict": "no_defect_found",
+   "mutants": 12,
+   "survived": 2,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/90",
+   "verdict": "no_defect_found",
+   "mutants": 7,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/91",
+   "verdict": "no_defect_found",
+   "mutants": 5,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/92",
+   "verdict": "no_defect_found",
+   "mutants": 13,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/93",
+   "verdict": "no_defect_found",
+   "mutants": 4,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/94",
+   "verdict": "weak_tests",
+   "mutants": 26,
+   "survived": 5,
+   "with_counterexample": 3,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 21,
+     "before": "maxx = 0",
+     "after": "maxx = 1",
+     "call": "skjkasdkd([29712])",
+     "expected": "0",
+     "actual": "1"
+    },
+    {
+     "kind": "mutant",
+     "line": 21,
+     "before": "maxx = 0",
+     "after": "maxx = -1",
+     "call": "skjkasdkd([29712])",
+     "expected": "0",
+     "actual": "raises ValueError"
+    },
+    {
+     "kind": "mutant",
+     "line": 16,
+     "before": "for i in range(2, int(n ** 0.5) + 1):",
+     "after": "for i in range(2, int(n ** 0.5) + 2):",
+     "call": "skjkasdkd([0, 8, 1, 2, 1])",
+     "expected": "2",
+     "actual": "1"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/95",
+   "verdict": "no_defect_found",
+   "mutants": 18,
+   "survived": 2,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/96",
+   "verdict": "no_defect_found",
+   "mutants": 11,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/97",
+   "verdict": "no_defect_found",
+   "mutants": 7,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/98",
+   "verdict": "no_defect_found",
+   "mutants": 10,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/99",
+   "verdict": "weak_tests",
+   "mutants": 23,
+   "survived": 13,
+   "with_counterexample": 7,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 29,
+     "before": "if num > 0:",
+     "after": "if num > 1:",
+     "call": "closest_integer('.5')",
+     "expected": "1",
+     "actual": "0"
+    },
+    {
+     "kind": "mutant",
+     "line": 29,
+     "before": "if num > 0:",
+     "after": "if num > -1:",
+     "call": "closest_integer('-0.5')",
+     "expected": "-1",
+     "actual": "0"
+    },
+    {
+     "kind": "mutant",
+     "line": 33,
+     "before": "elif len(value) > 0:",
+     "after": "elif len(value) > 1:",
+     "call": "closest_integer('1')",
+     "expected": "1",
+     "actual": "0"
+    },
+    {
+     "kind": "mutant",
+     "line": 24,
+     "before": "while value[-1] == '0':",
+     "after": "while value[-2] == '0':",
+     "call": "closest_integer('00.')",
+     "expected": "0",
+     "actual": "raises IndexError"
+    },
+    {
+     "kind": "mutant",
+     "line": 24,
+     "before": "while value[-1] == '0':",
+     "after": "while value[-0] == '0':",
+     "call": "closest_integer('0015.')",
+     "expected": "15",
+     "actual": "raises IndexError"
+    },
+    {
+     "kind": "mutant",
+     "line": 25,
+     "before": "value = value[:-1]",
+     "after": "value = value[:-2]",
+     "call": "closest_integer('0.0')",
+     "expected": "0",
+     "actual": "raises IndexError"
+    },
+    {
+     "kind": "mutant",
+     "line": 25,
+     "before": "value = value[:-1]",
+     "after": "value = value[:-0]",
+     "call": "closest_integer('14.0')",
+     "expected": "14",
+     "actual": "raises IndexError"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/100",
+   "verdict": "no_defect_found",
+   "mutants": 4,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/101",
+   "verdict": "no_defect_found",
+   "mutants": 2,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/102",
+   "verdict": "no_defect_found",
+   "mutants": 17,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/103",
+   "verdict": "no_defect_found",
+   "mutants": 16,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/104",
+   "verdict": "no_defect_found",
+   "mutants": 7,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/105",
+   "verdict": "weak_tests",
+   "mutants": 19,
+   "survived": 3,
+   "with_counterexample": 3,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 30,
+     "before": "dic = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven', 8: 'Eight', 9: 'Nine'}",
+     "after": "dic = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 7: 'Six', 7: 'Seven', 8: 'Eight', 9: 'Nine'}",
+     "call": "by_length([35, 1, 4, 6, 8, 2, 3])",
+     "expected": "['Eight', 'Six', 'Four', 'Three', 'Two', 'One']",
+     "actual": "['Eight', 'Four', 'Three', 'Two', 'One']"
+    },
+    {
+     "kind": "mutant",
+     "line": 31,
+     "before": "dic = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven', 8: 'Eight', 9: 'Nine'}",
+     "after": "dic = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 8: 'Seven', 8: 'Eight', 9: 'Nine'}",
+     "call": "by_length([9, 4, 7])",
+     "expected": "['Nine', 'Seven', 'Four']",
+     "actual": "['Nine', 'Four']"
+    },
+    {
+     "kind": "mutant",
+     "line": 31,
+     "before": "dic = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven', 8: 'Eight', 9: 'Nine'}",
+     "after": "dic = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 6: 'Seven', 8: 'Eight', 9: 'Nine'}",
+     "call": "by_length([9, 4, 7])",
+     "expected": "['Nine', 'Seven', 'Four']",
+     "actual": "['Nine', 'Four']"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/106",
+   "verdict": "no_defect_found",
+   "mutants": 29,
+   "survived": 2,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/107",
+   "verdict": "no_defect_found",
+   "mutants": 34,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/108",
+   "verdict": "weak_tests",
+   "mutants": 22,
+   "survived": 4,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 14,
+     "before": "n, neg = (-1 * n, -1)",
+     "after": "n, neg = (-1 * n, -0)",
+     "call": "count_nums([-43])",
+     "expected": "0",
+     "actual": "1"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/109",
+   "verdict": "no_defect_found",
+   "mutants": 10,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/110",
+   "verdict": "no_defect_found",
+   "mutants": 25,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/111",
+   "verdict": "no_defect_found",
+   "mutants": 14,
+   "survived": 4,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/112",
+   "verdict": "no_defect_found",
+   "mutants": 4,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/113",
+   "verdict": "no_defect_found",
+   "mutants": 14,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/114",
+   "verdict": "weak_tests",
+   "mutants": 15,
+   "survived": 4,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 14,
+     "before": "if s < 0:",
+     "after": "if s < -1:",
+     "call": "minSubArraySum([1, -3534547080903821])",
+     "expected": "-3534547080903821",
+     "actual": "-3534547080903820"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/115",
+   "verdict": "no_defect_found",
+   "mutants": 1,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/116",
+   "verdict": "weak_tests",
+   "mutants": 2,
+   "survived": 2,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 13,
+     "before": "return sorted(sorted(arr), key=lambda x: bin(x)[2:].count('1'))",
+     "after": "return sorted(sorted(arr), key=lambda x: bin(x)[3:].count('1'))",
+     "call": "sort_array([1, 0, 2, 1, -1, 4])",
+     "expected": "[0, -1, 1, 1, 2, 4]",
+     "actual": "[0, 1, 1, 2, 4, -1]"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/117",
+   "verdict": "no_defect_found",
+   "mutants": 9,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/118",
+   "verdict": "weak_tests",
+   "mutants": 23,
+   "survived": 2,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 21,
+     "before": "for i in range(len(word) - 2, 0, -1):",
+     "after": "for i in range(len(word) - 2, -1, -1):",
+     "call": "get_closest_vowel('ull')",
+     "expected": "''",
+     "actual": "'u'"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/119",
+   "verdict": "no_defect_found",
+   "mutants": 32,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/120",
+   "verdict": "no_defect_found",
+   "mutants": 3,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/121",
+   "verdict": "no_defect_found",
+   "mutants": 13,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/122",
+   "verdict": "no_defect_found",
+   "mutants": 5,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/123",
+   "verdict": "no_defect_found",
+   "mutants": 32,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/124",
+   "verdict": "weak_tests",
+   "mutants": 84,
+   "survived": 49,
+   "with_counterexample": 13,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 26,
+     "before": "if month < 1 or month > 12:",
+     "after": "if month < 1 or month >= 12:",
+     "call": "valid_date('12-01-2015')",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 32,
+     "before": "if month == 2 and day < 1 or day > 29:",
+     "after": "if (month == 2 or day < 1) or day > 29:",
+     "call": "valid_date('02-4-2060')",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 26,
+     "before": "if month < 1 or month > 12:",
+     "after": "if month < 0 or month > 12:",
+     "call": "valid_date('0-002-40')",
+     "expected": "False",
+     "actual": "True"
+    },
+    {
+     "kind": "mutant",
+     "line": 26,
+     "before": "if month < 1 or month > 12:",
+     "after": "if month < 1 or month > 13:",
+     "call": "valid_date('013-24-00')",
+     "expected": "False",
+     "actual": "True"
+    },
+    {
+     "kind": "mutant",
+     "line": 26,
+     "before": "if month < 1 or month > 12:",
+     "after": "if month < 1 or month > 11:",
+     "call": "valid_date('12-01-2015')",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 30,
+     "before": "if month in [4, 6, 9, 11] and day < 1 or day > 30:",
+     "after": "if month in [4, 6, 9, 11] and day <= 1 or day > 30:",
+     "call": "valid_date('04-01-3000')",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 32,
+     "before": "if month == 2 and day < 1 or day > 29:",
+     "after": "if month == 2 and day <= 1 or day > 29:",
+     "call": "valid_date('2-1-2100')",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 32,
+     "before": "if month == 2 and day < 1 or day > 29:",
+     "after": "if month == 2 and day > 1 or day > 29:",
+     "call": "valid_date('02-4-2060')",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 32,
+     "before": "if month == 2 and day < 1 or day > 29:",
+     "after": "if month == 2 and day >= 1 or day > 29:",
+     "call": "valid_date('02-4-2060')",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 30,
+     "before": "if month in [4, 6, 9, 11] and day < 1 or day > 30:",
+     "after": "if month in [4, 6, 9, 11] and day < 2 or day > 30:",
+     "call": "valid_date('04-01-3000')",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 32,
+     "before": "if month == 2 and day < 1 or day > 29:",
+     "after": "if month == 2 and day < 2 or day > 29:",
+     "call": "valid_date('2-1-2100')",
+     "expected": "True",
+     "actual": "False"
+    },
+    {
+     "kind": "mutant",
+     "line": 30,
+     "before": "if month in [4, 6, 9, 11] and day < 1 or day > 30:",
+     "after": "if month in [4, 7, 9, 11] and day < 1 or day > 30:",
+     "call": "valid_date('06-00-420')",
+     "expected": "False",
+     "actual": "True"
+    },
+    {
+     "kind": "mutant",
+     "line": 30,
+     "before": "if month in [4, 6, 9, 11] and day < 1 or day > 30:",
+     "after": "if month in [4, 5, 9, 11] and day < 1 or day > 30:",
+     "call": "valid_date('06-00-420')",
+     "expected": "False",
+     "actual": "True"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/125",
+   "verdict": "no_defect_found",
+   "mutants": 9,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/126",
+   "verdict": "weak_tests",
+   "mutants": 23,
+   "survived": 1,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 23,
+     "before": "if all((lst[i - 1] <= lst[i] for i in range(1, len(lst)))):",
+     "after": "if all((lst[i - 1] <= lst[i] for i in range(2, len(lst)))):",
+     "call": "is_sorted([5, 2, 3, 4])",
+     "expected": "False",
+     "actual": "True"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/127",
+   "verdict": "weak_tests",
+   "mutants": 37,
+   "survived": 16,
+   "with_counterexample": 9,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 25,
+     "before": "if num == 2:",
+     "after": "if num != 2:",
+     "call": "intersection((-11, 1), (-3, 1))",
+     "expected": "'NO'",
+     "actual": "'YES'"
+    },
+    {
+     "kind": "mutant",
+     "line": 30,
+     "before": "return True",
+     "after": "return False",
+     "call": "intersection((-11, 2), (-1, 3))",
+     "expected": "'YES'",
+     "actual": "'NO'"
+    },
+    {
+     "kind": "mutant",
+     "line": 27,
+     "before": "for i in range(2, num):",
+     "after": "for i in range(3, num):",
+     "call": "intersection((-11, 1), (-3, 1))",
+     "expected": "'NO'",
+     "actual": "'YES'"
+    },
+    {
+     "kind": "mutant",
+     "line": 27,
+     "before": "for i in range(2, num):",
+     "after": "for i in range(1, num):",
+     "call": "intersection((-11, 2), (-1, 3))",
+     "expected": "'YES'",
+     "actual": "'NO'"
+    },
+    {
+     "kind": "mutant",
+     "line": 28,
+     "before": "if num % i == 0:",
+     "after": "if num % i != 0:",
+     "call": "intersection((-11, 2), (-1, 3))",
+     "expected": "'YES'",
+     "actual": "'NO'"
+    },
+    {
+     "kind": "mutant",
+     "line": 28,
+     "before": "if num % i == 0:",
+     "after": "if num // i == 0:",
+     "call": "intersection((-11, 1), (-3, 1))",
+     "expected": "'NO'",
+     "actual": "'YES'"
+    },
+    {
+     "kind": "mutant",
+     "line": 28,
+     "before": "if num % i == 0:",
+     "after": "if num % i == 1:",
+     "call": "intersection((-11, 2), (-1, 3))",
+     "expected": "'YES'",
+     "actual": "'NO'"
+    },
+    {
+     "kind": "mutant",
+     "line": 28,
+     "before": "if num % i == 0:",
+     "after": "if num % i == -1:",
+     "call": "intersection((-11, 1), (-3, 1))",
+     "expected": "'NO'",
+     "actual": "'YES'"
+    },
+    {
+     "kind": "mutant",
+     "line": 29,
+     "before": "return False",
+     "after": "return True",
+     "call": "intersection((-11, 1), (-3, 1))",
+     "expected": "'NO'",
+     "actual": "'YES'"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/128",
+   "verdict": "no_defect_found",
+   "mutants": 14,
+   "survived": 2,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/129",
+   "verdict": "weak_tests",
+   "mutants": 41,
+   "survived": 5,
+   "with_counterexample": 5,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 33,
+     "before": "val = n * n + 1",
+     "after": "val = n * n - 1",
+     "call": "minPath([[9, 3], [3, 2]], 8)",
+     "expected": "[1, 5, 1, 5, 1, 5, 1, 5]",
+     "actual": "[1, 3, 1, 3, 1, 3, 1, 3]"
+    },
+    {
+     "kind": "mutant",
+     "line": 33,
+     "before": "val = n * n + 1",
+     "after": "val = n + n + 1",
+     "call": "minPath([[11, 8, 7, 2], [12, 13, 10, 15], [9, 3, 15, 6], [5, 16, 14, 4]], 9)",
+     "expected": "[1, 17, 1, 17, 1, 17, 1, 17, 1]",
+     "actual": "[1, 9, 1, 9, 1, 9, 1, 9, 1]"
+    },
+    {
+     "kind": "mutant",
+     "line": 33,
+     "before": "val = n * n + 1",
+     "after": "val = n * n + 2",
+     "call": "minPath([[9, 3], [3, 2]], 8)",
+     "expected": "[1, 5, 1, 5, 1, 5, 1, 5]",
+     "actual": "[1, 6, 1, 6, 1, 6, 1, 6]"
+    },
+    {
+     "kind": "mutant",
+     "line": 33,
+     "before": "val = n * n + 1",
+     "after": "val = n * n + 0",
+     "call": "minPath([[9, 3], [3, 2]], 8)",
+     "expected": "[1, 5, 1, 5, 1, 5, 1, 5]",
+     "actual": "[1, 4, 1, 4, 1, 4, 1, 4]"
+    },
+    {
+     "kind": "mutant",
+     "line": 41,
+     "before": "if j != 0:",
+     "after": "if j != -1:",
+     "call": "minPath([[5, 6, 7, 8], [1, 12, 2, 4], [9, 10, 11, 12], [13, 14, 15, 16]], 4)",
+     "expected": "[1, 5, 1, 5]",
+     "actual": "[1, 4, 1, 4]"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/130",
+   "verdict": "no_defect_found",
+   "mutants": 40,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/131",
+   "verdict": "no_defect_found",
+   "mutants": 19,
+   "survived": 2,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/132",
+   "verdict": "no_defect_found",
+   "mutants": 24,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/133",
+   "verdict": "no_defect_found",
+   "mutants": 5,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/134",
+   "verdict": "no_defect_found",
+   "mutants": 19,
+   "survived": 4,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/135",
+   "verdict": "weak_tests",
+   "mutants": 16,
+   "survived": 2,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 13,
+     "before": "i = 1",
+     "after": "i = 2",
+     "call": "can_arrange([3, 1, 5])",
+     "expected": "1",
+     "actual": "-1"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/136",
+   "verdict": "no_defect_found",
+   "mutants": 12,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/137",
+   "verdict": "no_defect_found",
+   "mutants": 6,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/138",
+   "verdict": "no_defect_found",
+   "mutants": 12,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/139",
+   "verdict": "no_defect_found",
+   "mutants": 11,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/140",
+   "verdict": "weak_tests",
+   "mutants": 55,
+   "survived": 7,
+   "with_counterexample": 2,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 28,
+     "before": "if end - start > 2:",
+     "after": "if end - start >= 2:",
+     "call": "fix_spaces('Mudasir HaniHf  ')",
+     "expected": "'Mudasir_HaniHf_'",
+     "actual": "'Mudasir_HaniHf-'"
+    },
+    {
+     "kind": "mutant",
+     "line": 28,
+     "before": "if end - start > 2:",
+     "after": "if end - start > 1:",
+     "call": "fix_spaces('Mudasir HaniHf  ')",
+     "expected": "'Mudasir_HaniHf_'",
+     "actual": "'Mudasir_HaniHf-'"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/141",
+   "verdict": "no_defect_found",
+   "mutants": 24,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/142",
+   "verdict": "no_defect_found",
+   "mutants": 24,
+   "survived": 2,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/143",
+   "verdict": "no_defect_found",
+   "mutants": 23,
+   "survived": 3,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/144",
+   "verdict": "no_defect_found",
+   "mutants": 7,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/145",
+   "verdict": "no_defect_found",
+   "mutants": 17,
+   "survived": 2,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/146",
+   "verdict": "no_defect_found",
+   "mutants": 28,
+   "survived": 3,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/147",
+   "verdict": "no_defect_found",
+   "mutants": 25,
+   "survived": 4,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/148",
+   "verdict": "no_defect_found",
+   "mutants": 14,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/149",
+   "verdict": "no_defect_found",
+   "mutants": 6,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/150",
+   "verdict": "weak_tests",
+   "mutants": 9,
+   "survived": 1,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 13,
+     "before": "for i in range(2, n):",
+     "after": "for i in range(3, n):",
+     "call": "x_or_y(4, 512, 1233)",
+     "expected": "1233",
+     "actual": "512"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/151",
+   "verdict": "no_defect_found",
+   "mutants": 15,
+   "survived": 2,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/152",
+   "verdict": "no_defect_found",
+   "mutants": 1,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/153",
+   "verdict": "no_defect_found",
+   "mutants": 17,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/154",
+   "verdict": "weak_tests",
+   "mutants": 13,
+   "survived": 6,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 14,
+     "before": "for i in range(len(a) - l + 1):",
+     "after": "for i in range(len(a) - l + 0):",
+     "call": "cycpattern_check('abaab', 'aabb')",
+     "expected": "True",
+     "actual": "False"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/155",
+   "verdict": "no_defect_found",
+   "mutants": 16,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/156",
+   "verdict": "no_defect_found",
+   "mutants": 39,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/157",
+   "verdict": "weak_tests",
+   "mutants": 16,
+   "survived": 3,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 12,
+     "before": "return a * a == b * b + c * c or b * b == a * a + c * c or c * c == a * a + b * b",
+     "after": "return a * a == b * b + c * c or b * b == a * a + (c + c) or c * c == a * a + b * b",
+     "call": "right_angle_triangle(1, 3, 4)",
+     "expected": "False",
+     "actual": "True"
+    }
+   ]
+  },
+  {
+   "id": "HumanEval/158",
+   "verdict": "no_defect_found",
+   "mutants": 2,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/159",
+   "verdict": "no_defect_found",
+   "mutants": 8,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/160",
+   "verdict": "no_defect_found",
+   "mutants": 6,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/161",
+   "verdict": "no_defect_found",
+   "mutants": 16,
+   "survived": 1,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/162",
+   "verdict": "no_defect_found",
+   "mutants": 1,
+   "survived": 0,
+   "with_counterexample": 0,
+   "unfinished": 0,
+   "detail": "",
+   "findings": []
+  },
+  {
+   "id": "HumanEval/163",
+   "verdict": "weak_tests",
+   "mutants": 13,
+   "survived": 3,
+   "with_counterexample": 1,
+   "unfinished": 0,
+   "detail": "",
+   "findings": [
+    {
+     "kind": "mutant",
+     "line": 15,
+     "before": "return [i for i in range(lower, upper + 1) if i % 2 == 0]",
+     "after": "return [i for i in range(lower, upper + 2) if i % 2 == 0]",
+     "call": "generate_integers(2, 5)",
+     "expected": "[2, 4]",
+     "actual": "[2, 4, 6]"
+    }
+   ]
+  }
+ ]
+}
